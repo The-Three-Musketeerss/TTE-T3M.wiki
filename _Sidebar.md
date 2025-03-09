@@ -1,1 +1,2 @@
 - **[Home](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Home)**
+- **[Documentation](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Documentation)**
