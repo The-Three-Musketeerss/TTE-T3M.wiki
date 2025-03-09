@@ -1,2 +1,4 @@
 - **[Home](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Home)**
 - **[Documentation](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Documentation)**
+    - **[Branch strategy](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Branch-strategy)**
+    - **[Pull request process](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Pull-request-process)**
