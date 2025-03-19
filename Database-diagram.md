@@ -1,1 +1,1 @@
-![db (1)](https://github.com/user-attachments/assets/d41185a8-9401-4da2-813b-bb62a197306b)
+![db_wishlists](https://github.com/user-attachments/assets/13164d68-2768-45c8-9983-03f8cf61f577)
