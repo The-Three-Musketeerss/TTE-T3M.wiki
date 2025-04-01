@@ -5,3 +5,5 @@
     - **[Repository settings](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Repository-settings)**
     - **[Project architecture](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Project-architecture)**
     - **[Database diagram](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Database-diagram)**
+- **[API Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Endpoints)**
+    - **[Product Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Product-Endpoints)**
