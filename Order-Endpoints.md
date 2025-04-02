@@ -1,12 +1,14 @@
 # Order Endpoints
 
+All endpoints below are restricted to shopper users only.
+
+**Permissions Required**  
+Requires authentication with the `ShopperOnly`policy
+
 ## POST /api/orders
 
 **Description**  
 Creates an order from the authenticated user's cart. It validates product availability; updates inventory and clears the cart after order creation.
-
-**Permissions Required**  
-Requires authentication with the `ShopperOnly` policy.
 
 **Request**  
 No body is required. The `userId` is extracted from the JWT token.
@@ -24,9 +26,6 @@ No body is required. The `userId` is extracted from the JWT token.
 
 **Description**  
 Returns all orders placed by the authenticated user, including items in each order.
-
-**Permissions Required**  
-Requires authentication with the `ShopperOnly` policy.
 
 **Response Example**
 ```json
