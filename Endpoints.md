@@ -5,3 +5,8 @@ Welcome to the API documentation for our .NET-based backend. This section provid
 ## Endpoint Categories
 - **[Product Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Product-Endpoints)**
 - **[Order Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Order-Endpoints)**
+- **[Coupon Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Coupon-Endpoints)**
+- **[Cart Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Cart-Endpoints)**
+- **[Category Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Category-Endpoints)**
+- **[Wishlist Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Wishlist-Endpoints)**
+- **[Auth Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Auth-Endpoints)**
