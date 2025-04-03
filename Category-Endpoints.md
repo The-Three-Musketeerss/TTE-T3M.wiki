@@ -1,5 +1,62 @@
 # Category Endpoints
 
+## GET /api/categories
+
+**Description**  
+Retrieves all approved categories.
+
+**Permissions Required**  
+No authentication required (public endpoint).
+
+**Response example**
+```json
+{
+    "success": true,
+    "message": "Categories retrieved successfully.",
+    "data": [
+        {
+            "id": 1,
+            "name": "men's clothing"
+        },
+        {
+            "id": 2,
+            "name": "jewelery"
+        }
+    ]
+}
+```
+
+## POST /api/categories
+
+**Description**  
+Creates a new category.
+
+**Permissions Required**  
+Authenticated   
+Policy: `CanAccessDashboard`
+Role-based behavior:
+- ADMIN: Creates immediately
+- EMPLOYEE: Creates a pending job
+
+**Request body**
+```json
+{
+  "name": "New Category"
+}
+```
+
+**Response example**   
+```json
+{
+    "success": true,
+    "message": "Category created successfully.",
+    "data": {
+        "id": 6,
+        "name": "mobile"
+    }
+}
+```
+
 ## PUT /api/categories/{categoryId}
 
 **Description**  
