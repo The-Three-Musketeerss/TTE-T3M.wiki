@@ -2,7 +2,7 @@
 
 ## POST /api/auth/signup
 **Description**  
-Register a shopper in the DB with auto assigned rol (shopper ID=3)
+Register a shopper in the DB with auto assigned role (shopper ID=3)
 
 **Permissions Required**  
 No authentication required (public endpoint).
@@ -57,5 +57,37 @@ No authentication required (public endpoint).
     "username": "john_doe",
     "email": "user@example.com"
   }
+}
+```
+
+## POST /api/auth/admin
+
+**Description**  
+Register a employee in the DB with auto assigned role (employee ID=2)
+
+**Permissions Required**  
+Requires authentication with the `AdminOnly` policy
+
+**Request body**
+```json
+{
+  "name": "example",
+  "userName": "exampleUsername",
+  "email": "example@gmail.com",
+  "password": "securepassword123"
+}
+```
+
+**Response example**
+```json
+{
+    "success": true,
+    "message": "User registered successfully",
+    "data": {
+        "id": 7,
+        "userName": "trial",
+        "email": "exampleEmployee@gmail.com",
+        "role": "Employee"
+    }
 }
 ```
