@@ -26,3 +26,13 @@ Authentication required (SuperAdmin).
 ```
 
 **Response Example**
+
+```json
+{
+  "success": true,
+  "message": "User username has been updated successfully.",
+  "data": null
+}
+```
+
+## DELETE /api/user/{username}
