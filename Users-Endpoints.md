@@ -1,5 +1,41 @@
 # User Endpoints
 
+## GET /api/user
+
+**Description**  
+Get all users.
+
+**Permissions Required**  
+Requires authentication with the `AdminOnly` policy
+
+**Response Example**
+
+```json
+{
+    "success": true,
+    "message": "Users retrieved successfully",
+    "data": [
+        {
+            "id": 1,
+            "userName": "USER",
+            "email": "user@email.com",
+            "name": "user",
+            "password": "$2b$10$opTRBGPWNxPgNiIH9q8DQefYT4Ng65b47mOsMU.Gt2FllakOKKBNy",
+            "role": "Admin"
+        },
+        {
+            "id": 2,
+            "userName": "User",
+            "email": "user2@email.com",
+            "name": "user2",
+            "password": "$2b$10$opTRBGPWNxPgNiIH9q8DQefYT4Ng65b47mOsMU.Gt2FllaJDKNE3D",
+            "role": "Shopper"
+        }
+       ]
+}
+```
+
+
 ## PUT /api/user/{username}
 
 **Description**  
