@@ -3,7 +3,7 @@
 ## GET /api/user
 
 **Description**  
-Get all users.
+Retrieves all users.
 
 **Permissions Required**  
 Requires authentication with the `AdminOnly` policy
