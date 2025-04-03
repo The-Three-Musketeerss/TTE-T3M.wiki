@@ -36,3 +36,25 @@ Authentication required (SuperAdmin).
 ```
 
 ## DELETE /api/user/{username}
+
+**Description**  
+Delete a user as SuperAdmin.
+
+**Permissions Required**  
+Authentication required (SuperAdmin).
+
+**Request Example**
+```json
+[
+  "Shopper","shopper2",...
+]
+```
+
+**Response Example**
+```json
+{
+    "success": true,
+    "message": "Users deleted successfully.",
+    "data": null
+}
+```
