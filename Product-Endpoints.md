@@ -43,6 +43,7 @@ No authentication required (public endpoint).
   "totalCount": 35,
   "totalPages": 4
 }
+```
 
 ## PATCH /api/products/{productId}
 
