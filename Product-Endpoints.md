@@ -43,3 +43,39 @@ No authentication required (public endpoint).
   "totalCount": 35,
   "totalPages": 4
 }
+
+## PATCH /api/products/{productId}
+
+**Description**  
+Updates the specified fields of a product.
+
+**Permissions Required**  
+Authenticated   
+Policy: `CanAccessDashboard`
+Role-based behavior:
+- ADMIN: Creates immediately
+- EMPLOYEE: Creates a pending job
+
+**Request body**
+```json
+{
+  "title": "string",
+  "price": 0,
+  "description": "string",
+  "category": "string",
+  "image": "string",
+  "inventory": {
+    "total": 2147483647,
+    "available": 2147483647
+  }
+}
+```
+
+**Response example**   
+```json
+{
+    "success": true,
+    "message": "Product updated successfully.",
+    "data": null
+}
+```
