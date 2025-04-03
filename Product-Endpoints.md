@@ -53,9 +53,6 @@ Updates the specified fields of a product.
 **Permissions Required**  
 Authenticated   
 Policy: `CanAccessDashboard`
-Role-based behavior:
-- ADMIN: Creates immediately
-- EMPLOYEE: Creates a pending job
 
 **Request body**
 ```json
@@ -77,6 +74,27 @@ Role-based behavior:
 {
     "success": true,
     "message": "Product updated successfully.",
+    "data": null
+}
+```
+
+## DELETE /api/products/{productId}
+
+**Description**  
+Deletes the specified product.
+
+**Permissions Required**  
+Authenticated   
+Policy: `CanAccessDashboard`
+Role-based behavior:
+- ADMIN: Deletes immediately
+- EMPLOYEE: Creates a pending job
+
+**Response example**   
+```json
+{
+    "success": true,
+    "message": "Product deleted successfully.",
     "data": null
 }
 ```
