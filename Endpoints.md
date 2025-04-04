@@ -12,3 +12,4 @@ Welcome to the API documentation for our .NET-based backend. This section provid
 - **[Auth Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Auth-Endpoints)**
 - **[Users Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Users-Endpoints)**
 - **[Review Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Review-Endpoints)**
+- **[Job Endpoints](https://github.com/The-Three-Musketeerss/TTE-T3M/wiki/Job-Endpoints)**
