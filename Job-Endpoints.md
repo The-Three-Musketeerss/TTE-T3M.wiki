@@ -1,6 +1,6 @@
 # Job Endpoints
 
-## POST /api/reviewJob/1
+## POST /api/reviewJob/{id}
 
 **Description**  
 As SuperAdmin you can review the pending jobs(approve - decline are the only actions)
