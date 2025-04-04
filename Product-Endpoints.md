@@ -31,7 +31,7 @@ Authentication required.
     "message": "Product created successfully.",
     "data": {
         "id": 0,
-        "Title": "Name."
+        "Title": "name"
     }
 }
 ```
